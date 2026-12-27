@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# dataset (academic-use licence, do not redistribute) and generated config
+data/
+configs/data.yaml
+*.zip
+
+# weights and training output
+*.pt
+runs/
+out/

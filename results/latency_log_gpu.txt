@@ -1,0 +1,54 @@
+[warmup]
+
+=== 010471.jpg  (14.1 ms, 1 detection(s)) ===
+[
+  {
+    "class_id": 1,
+    "class_name": "Straight_Knife",
+    "confidence": 0.5744,
+    "bbox": [
+      578.7,
+      297.7,
+      762.6,
+      351.0
+    ]
+  }
+]
+-> annotated saved to runs\api_smoke\annotated_010471.jpg
+
+=== 010466.jpg  (14.4 ms, 1 detection(s)) ===
+[
+  {
+    "class_id": 1,
+    "class_name": "Straight_Knife",
+    "confidence": 0.6484,
+    "bbox": [
+      862.2,
+      485.0,
+      922.8,
+      648.7
+    ]
+  }
+]
+-> annotated saved to runs\api_smoke\annotated_010466.jpg
+
+=== 010467.jpg  (14.8 ms, 1 detection(s)) ===
+[
+  {
+    "class_id": 4,
+    "class_name": "Multi-tool_Knife",
+    "confidence": 0.5533,
+    "bbox": [
+      880.9,
+      466.7,
+      937.6,
+      519.3
+    ]
+  }
+]
+-> annotated saved to runs\api_smoke\annotated_010467.jpg
+
+=== error boundary check (missing file) ===
+raised DetectorError as expected: image file not found: does_not_exist.jpg
+
+[ok] api smoke test complete
